@@ -120,11 +120,6 @@ FunFact        : Ex-geometra turned cloud admin since 2021 📐 ➜ ☁️
 
 ---
 
-### 📝 Latest from M365 Insight
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:50E6FF,50:0078D4,100:0F2027&height=120&section=footer" width="100%" />
 </p>
